@@ -2,16 +2,18 @@
 
 ## Description
 
-This is a simple React Native Todo List application. Users can add tasks, mark them as completed by pressing them, and view their tasks in a list.
+This is a simple React Native Todo List application. Users can add tasks, mark them as completed by pressing them, delete tasks, and view their tasks in a list.
 
-The tasks are saved to the phone's local storage, so they remain available when the application is reopened.
+The application uses the `useReducer` hook to manage the todo list state. Tasks are stored in memory while the application is running.
 
 ## Features
 
 - Add new tasks
 - Mark tasks as completed or uncompleted by pressing them
 - Completed tasks are displayed with strikethrough text
-- Save tasks using AsyncStorage
+- Delete tasks using the Delete button
+- Manage task state using the `useReducer` hook
+- Use a custom `useTodos` hook to handle task-related state and functions
 - Display tasks in a list
 
 ## Technologies used
@@ -19,7 +21,8 @@ The tasks are saved to the phone's local storage, so they remain available when 
 - React Native
 - Expo
 - TypeScript
-- AsyncStorage
+- React Hooks (`useReducer`)
+- Custom Hooks
 
 ## Running the application
 
